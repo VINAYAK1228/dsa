@@ -1,0 +1,15 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        int[] arr={1, 1,1,2,2,2,2,3,3};
+        HashMap<Integer, Integer> name=new Hashmap<>();
+        for(int num: arr){
+            if(name.contains(num)){
+                name.put(num,name.get(num)+1);
+            }
+            else{
+                name.put(nums,1);
+            }
+        }
+    }
+}
